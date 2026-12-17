@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Нарешка. Вариант 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <h1 class="page-title">ОГЭ. Нарешка. Вариант 2</h1>
+    
+
+    <!-- Сюда JavaScript сам добавит карточки заданий -->
+    <div id="tasks-container"></div>
+
+    <!-- Кнопка общей статистики -->
+    <div class="stats-btn-wrap">
+      <button id="stats-btn" class="stats-btn">Общая статистика</button>
+    </div>
+
+    <!-- Панель статистики -->
+    <section id="stats-panel" class="stats-panel">
+      <h2 class="stats-title">Общая статистика</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-value" id="stat-solved">0</div>
+          <div class="stat-label">Решено заданий</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value" id="stat-correct">0</div>
+          <div class="stat-label">Верных</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value" id="stat-wrong">0</div>
+          <div class="stat-label">С ошибкой</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value" id="stat-avg">—</div>
+          <div class="stat-label">Средняя попытка</div>
+        </div>
+      </div>
+      <ul class="stats-list" id="stats-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
